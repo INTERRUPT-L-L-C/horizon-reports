@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://interrupt-l-l-c.github.io/horizon-reports/sitemap.xml

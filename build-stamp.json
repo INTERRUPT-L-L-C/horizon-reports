@@ -1,0 +1,99 @@
+{
+  "generated": "2026-12-24T08:09:38Z",
+  "date": "2026-12-24",
+  "base": "https://interrupt-l-l-c.github.io/horizon-reports",
+  "max": 250,
+  "force": false,
+  "fresh_hours": 20,
+  "duration_seconds": 23.562205792,
+  "requests": 109,
+  "selected": 4817,
+  "built": 2,
+  "skipped": 4815,
+  "failed": 0,
+  "pages_total": 4862,
+  "lists": [
+    {
+      "key": "profit",
+      "passed": 635,
+      "evaluated": 2192,
+      "pages": 2
+    },
+    {
+      "key": "cash",
+      "passed": 795,
+      "evaluated": 2664,
+      "pages": 2
+    },
+    {
+      "key": "dividend",
+      "passed": 653,
+      "evaluated": 1228,
+      "pages": 2
+    },
+    {
+      "key": "cover",
+      "passed": 3251,
+      "evaluated": 4479,
+      "pages": 7
+    },
+    {
+      "key": "profitable",
+      "passed": 1542,
+      "evaluated": 4392,
+      "pages": 4
+    },
+    {
+      "key": "revenue",
+      "passed": 2358,
+      "evaluated": 3720,
+      "pages": 5
+    },
+    {
+      "key": "fcf",
+      "passed": 1255,
+      "evaluated": 3031,
+      "pages": 3
+    },
+    {
+      "key": "debt",
+      "passed": 1494,
+      "evaluated": 2514,
+      "pages": 3
+    },
+    {
+      "key": "shares",
+      "passed": 1801,
+      "evaluated": 4511,
+      "pages": 4
+    },
+    {
+      "key": "div",
+      "passed": 1064,
+      "evaluated": 1265,
+      "pages": 3
+    },
+    {
+      "key": "all",
+      "passed": 308,
+      "evaluated": 2927,
+      "pages": 1
+    }
+  ],
+  "failures": null,
+  "warnings": [
+    {
+      "ticker": "LTRX",
+      "reason": "insider filings unavailable: stockreport: SEC answered HTTP 504"
+    },
+    {
+      "ticker": "TRUP",
+      "reason": "insider filings unavailable: stockreport: SEC answered HTTP 504"
+    }
+  ],
+  "self_check": {
+    "link_errors": null,
+    "banned_words": null,
+    "structure_errors": null
+  }
+}
