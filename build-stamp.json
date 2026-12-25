@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-24T23:08:39Z",
-  "date": "2026-12-24",
+  "generated": "2026-12-25T01:08:50Z",
+  "date": "2026-12-25",
   "base": "https://interrupt-l-l-c.github.io/horizon-reports",
   "max": 250,
   "force": false,
   "fresh_hours": 20,
-  "duration_seconds": 18.1410615,
+  "duration_seconds": 18.022535833,
   "requests": 74,
   "selected": 4817,
   "built": 0,
   "skipped": 4817,
   "failed": 0,
-  "pages_total": 4863,
+  "pages_total": 4864,
   "lists": [
     {
       "key": "profit",

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new: Christmas 2026 — Horizon</title>
+<meta name="description" content="Horizon's Christmas 2026 update in one minute: company reports from SEC filings, eleven published lists, watchlist checks, compare, institutional holders, alerts and a rebuilt settings card — with pictures of the bot's real output.">
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--fg:#1a1a1a;--muted:#555555;--line:#d0d0d0;--accent:#1c4f9c;--card:#f6f7f9;--pass:#1a6b32}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#e8e8e8;--muted:#a8a8a8;--line:#3a3f45;--accent:#8ab4f8;--card:#1b1e22;--pass:#7cc796}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:16px;max-width:860px;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{border-bottom:1px solid var(--line);padding-bottom:12px}
+h1{font-size:1.7rem;margin:.2em 0}
+h2{font-size:1.3rem;margin:1.6em 0 .4em;border-top:1px solid var(--line);padding-top:1em}
+p{margin:.5em 0}
+a{color:var(--accent)}
+.kicker{color:var(--muted);font-size:.9rem;margin:0}
+.fine{color:var(--muted);font-size:.85rem}
+.lead{font-size:1.12rem}
+code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font:.88em/1.4 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;overflow-wrap:anywhere}
+.cmd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:.6em 0}
+.cmd code{border:0;background:none;padding:0;flex:1;min-width:0}
+button.copy{font:inherit;font-size:.8rem;padding:3px 10px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--accent);cursor:pointer}
+figure{margin:1em 0}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;display:block}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:.4em}
+.note{background:var(--card);border-left:4px solid var(--accent);border-radius:4px;padding:8px 12px;margin:.6em 0;font-size:.92rem}
+.newbox{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pass);border-radius:6px;padding:10px 16px;margin:1em 0}
+.newbox ul{margin:.3em 0;padding-left:1.4em}
+.newbox li{margin:.2em 0}
+details.shot{margin:.8em 0;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:8px 12px}
+details.shot summary{cursor:pointer;color:var(--accent);font-size:.95rem;font-weight:600}
+details.shot figure{margin:.8em 0 .2em}
+footer{margin-top:2em;border-top:1px solid var(--line);padding-top:1em}
+ul{padding-left:1.4em}
+li{margin:.25em 0}
+@media print{body{max-width:none;padding:0;color:#000;background:#fff}a{color:#000;text-decoration:underline}button.copy{display:none}details.shot{border:0;background:none}details.shot>figure{display:block}}
+</style>
+<noscript><style>button.copy{display:none}</style></noscript>
+</head>
+<body>
+<header>
+<p class="kicker">Horizon · Interrupt L.L.C. · the paid Discord market-data bot</p>
+<h1>What's new: Christmas 2026</h1>
+<p class="lead">This Christmas, Horizon reads companies' own SEC filings — and shows you what it finds, with the numbers.</p>
+<p>Merry Christmas, and thank you for being here. Everything below is live in the server today; try one command now.</p>
+</header>
+
+<nav class="newbox" aria-label="New this Christmas">
+<strong>New this Christmas — eight things you can now do:</strong>
+<ul>
+<li><a href="#report">Read a company's own filings in one card</a> — <code>/hz report</code></li>
+<li><a href="#screen">Find companies by eleven published rule lists</a> — <code>/hz screen</code></li>
+<li><a href="#mine">Run the seven checks on your own watchlist</a> — <code>/hz screen criteria:mine</code></li>
+<li><a href="#compare">Compare two companies side by side</a> — <code>/hz compare</code></li>
+<li><a href="#holders">See who holds a company, or one institution's holdings</a> — <code>/hz holders</code></li>
+<li><a href="#alerts">Get a direct message when something changes</a> — <code>/hz alerts</code></li>
+<li><a href="#settings">See every setting on one private card</a> — <code>/hz settings</code></li>
+<li><a href="#pages">Share a report as a public page</a> — no account needed</li>
+</ul>
+<p class="fine">Release 3.3.20, 2026-12-24 (shipped as releases 3.3.9 to 3.3.20). Every picture is the bot's own card builder run on live SEC filings today; each caption names the company and date. Reported facts and plain arithmetic, the same for every reader. Not advice and not a recommendation to buy or sell.</p>
+</nav>
+
+<main>
+
+<section id="report">
+<h2>Read a company's own filings in one card</h2>
+<div class="cmd"><code>/hz report symbol:NVDA</code><button class="copy" type="button" data-cmd="/hz report symbol:NVDA">Copy</button></div>
+<p>Revenue, profit, debt, cash, dividend, the latest quarter, five years of totals, institutional holders, what insiders did in the last 90 days, and seven plain checks — each pass or fail with its numbers shown. The title links to the company's filings; “Full page” opens the shareable public page. The checks are plain tests on reported figures, not a rating: a pass means the test's numbers came out positive, nothing more. A ➖ means the figure is not on file; it is not counted as passed.</p>
+<figure>
+<img src="img/report-nvda.png" alt="The bot's real report card for NVDA: fiscal year ended 2026-01-25, size and growth, latest quarter, five-year totals, profitability, financial health, cash flow, institutional holders, insiders, seven checks all passed, and a Full page link." width="780" height="3492">
+<figcaption>Real output for NVDA on 2026-12-24, drawn from the bot's own data. Filings-only build: the live card also shows valuation and price levels from the day's share price.</figcaption>
+</figure>
+<p>Funds, ETFs and crypto file no company statements with the SEC — the bot says so instead of showing empty figures. Foreign companies report in their own currency; the card names it.</p>
+</section>
+
+<div class="note">
+<p><strong>Before this update:</strong> Horizon answered with price trend, levels and news for your watchlist (<code>/hz check</code>, <code>/hz refresh</code>). <strong>Now it also reads the filings.</strong> The commands below are new since release 3.3.9 (2026-12-23); the watchlist commands work as before.</p>
+</div>
+
+<section id="screen">
+<h2>Find companies by published rules</h2>
+<div class="cmd"><code>/hz screen</code><button class="copy" type="button" data-cmd="/hz screen">Copy</button></div>
+<div class="cmd"><code>/hz screen criteria:profit</code><button class="copy" type="button" data-cmd="/hz screen criteria:profit">Copy</button></div>
+<div class="cmd"><code>/hz screen criteria:profit page:2</code><button class="copy" type="button" data-cmd="/hz screen criteria:profit page:2">Copy</button></div>
+<p>Eleven published lists over every company in the SEC's list (7,940 companies today). With no choice, <code>/hz screen</code> shows every list with its rule and counts; pick one to see its companies. Each card writes its own rule, its period and its counts; 40 tickers a page, largest revenue first. The menu under a list opens any ticker's full report.</p>
+<p>A list is the companies that passed a published rule — the rule is written on the card. It is not a recommendation, and nothing here ranks companies or tells anyone what to do.</p>
+<details class="shot">
+<summary>See the real card: the profit list, with the menu under it</summary>
+<figure>
+<img src="img/screen-profit.png" alt="The bot's real profit list card: its rule, the period, 635 companies passed, page 1 of 16 with 40 tickers, and the menu underneath that opens any ticker's report." width="780" height="1714">
+<figcaption>Real output for the profit list on 2026-12-24, drawn from the bot's own data.</figcaption>
+</figure>
+</details>
+<p>Screens use calendar years; reports use the company's own fiscal years. Near a year end the two can differ for a company whose year ends in another month — both cards state their period.</p>
+</section>
+
+<section id="mine">
+<h2>Run the seven checks on your own watchlist</h2>
+<div class="cmd"><code>/hz screen criteria:mine</code><button class="copy" type="button" data-cmd="/hz screen criteria:mine">Copy</button></div>
+<p>The same seven checks on every US stock on your active watchlist — one compact row per ticker with the count passed. Crypto and funds are named at the end with the reason, not silently dropped.</p>
+<details class="shot">
+<summary>See the real card: an example watchlist checked</summary>
+<figure>
+<img src="img/screen-mine.png" alt="The bot's real watchlist checks card for an example watchlist: one row per covered ticker with seven P, F or dash marks and the count passed, plus a not-covered list naming BTC/USD as crypto and SPY as a fund." width="780" height="1538">
+<figcaption>Real output for an example watchlist (NVDA, KO, JPM, SPY, BTC/USD) on 2026-12-24, drawn from the bot's own data. Your own list replaces the example.</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="compare">
+<h2>Compare two companies side by side</h2>
+<div class="cmd"><code>/hz compare a:KO b:PEP</code><button class="copy" type="button" data-cmd="/hz compare a:KO b:PEP">Copy</button></div>
+<p>Only the figures both companies report, each in its own reporting currency, no price used, no winner named — the same facts for both, side by side.</p>
+<details class="shot">
+<summary>See the real card: KO vs PEP</summary>
+<figure>
+<img src="img/compare-ko-pep.png" alt="The bot's real compare card for KO and PEP: a monospaced table of the figures both companies report, then the seven checks as P, F or dash marks for each." width="780" height="1964">
+<figcaption>Real output for KO and PEP on 2026-12-24, drawn from the bot's own data.</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="holders">
+<h2>See who holds a company — or one institution's holdings</h2>
+<div class="cmd"><code>/hz holders symbol:KO</code><button class="copy" type="button" data-cmd="/hz holders symbol:KO">Copy</button></div>
+<div class="cmd"><code>/hz holders institution:BlackRock, Inc.</code><button class="copy" type="button" data-cmd="/hz holders institution:BlackRock, Inc.">Copy</button></div>
+<p>The institutions holding a company and who added or cut most last quarter: the ten largest holders, the biggest increases and decreases, who is new and who is gone. Or turn it around: one institution's holdings and changes, with names suggested as you type (the 300 largest managers). The data is Form 13F — the quarterly filing large institutions make of their long positions: managers with $100 million or more, filed up to 45 days after the quarter ends. The card names its quarter; some positions are filed confidentially and are not in the totals.</p>
+<details class="shot">
+<summary>See the real card: KO's institutional holders</summary>
+<figure>
+<img src="img/holders-ko.png" alt="The bot's real holders card for KO: quarter ended 2026-09-30, 3,706 institutions reporting 3.19B shares, the change versus the prior quarter, the ten largest holders, largest increases and decreases, new and gone counts, and the Form 13F limits line." width="780" height="2490">
+<figcaption>Real output for KO on 2026-12-24, drawn from the bot's own data (the embedded Form 13F index, latest two quarters).</figcaption>
+</figure>
+</details>
+<details class="shot">
+<summary>See the real card: one institution's holdings (BlackRock, Inc.)</summary>
+<figure>
+<img src="img/holders-institution.png" alt="The bot's real institution card for BlackRock, Inc.: quarter ended 2026-09-30, 4,008 companies held, its largest holdings by ticker and shares, its largest adds and cuts versus the prior quarter, and the Form 13F limits line." width="780" height="2224">
+<figcaption>Real output for BlackRock, Inc. on 2026-12-24, drawn from the bot's own data (the embedded Form 13F institution index).</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="alerts">
+<h2>Get a direct message when something changes</h2>
+<div class="cmd"><code>/hz alerts</code><button class="copy" type="button" data-cmd="/hz alerts">Copy</button></div>
+<div class="cmd"><code>/hz alerts kind:check action:on</code><button class="copy" type="button" data-cmd="/hz alerts kind:check action:on">Copy</button></div>
+<p>A direct message when a company on your watchlist files a report, an insider buys, or a check flips. Every kind starts off; you turn on only what you want. One run a day, in the morning (New York time); the first sight of a company is saved silently as a baseline, so turning alerts on does not flood you with old news.</p>
+<details class="shot">
+<summary>See the real reply: /hz alerts for a new member (every kind off)</summary>
+<figure>
+<img src="img/alerts.png" alt="The bot's real private reply to /hz alerts for a new member: the three kinds listed, each off, with the line showing how to change one." width="780" height="832">
+<figcaption>Real output for /hz alerts on 2026-12-24 (a new member's setting: every kind off), drawn from the bot's own data.</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="settings">
+<h2>See every setting on one private card</h2>
+<div class="cmd"><code>/hz settings</code><button class="copy" type="button" data-cmd="/hz settings">Copy</button></div>
+<p>Your plan, active watchlist, time zone, colorblind mode, private output and the alert switches, with menus and buttons to change them. Every change answers with what changed, from what to what, and the way back. Honest limit: time zone and colorblind mode are saved today but do not yet change what you receive; the card says so plainly.</p>
+<details class="shot">
+<summary>See the real card: the rebuilt settings overview (example member)</summary>
+<figure>
+<img src="img/settings.png" alt="The bot's real rebuilt settings card for an example Pro member: plan and caps, active watchlist, timezone with local time, colorblind mode, private output, the three alert kinds, two menus and five buttons including All alerts off." width="780" height="2182">
+<figcaption>Real output for an example member (Pro plan, 5 symbols on list 1, check alerts on) on 2026-12-24, drawn from the bot's own data. The card is the bot's own settings renderer; your card shows your own plan and settings.</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="pages">
+<h2>Share a report as a public page</h2>
+<p>4,817 companies have a public report page at <a href="https://interrupt-l-l-c.github.io/horizon-reports">interrupt-l-l-c.github.io/horizon-reports</a> — the same SEC figures, no account needed, shareable with anyone. The report card's “Full page” link opens the company's page (visible in the NVDA picture above).</p>
+</section>
+
+<section id="help">
+<h2>Getting help, and the honest limits</h2>
+<ul>
+<li><strong>In Discord:</strong> <code>/hz help</code> lists every command with an example, privately. When a fetch fails the bot says so plainly — wait a minute and run the command again.</li>
+<li><strong>A problem with your account or a symbol:</strong> open a support ticket in the Horizon Discord.</li>
+<li><strong>Subscription and billing:</strong> the store at <a href="https://subscord.com/store/horizon">subscord.com/store/horizon</a>.</li>
+<li><strong>The full guide:</strong> every command with full-size pictures and the common mistakes, at <a href="https://interrupt-l-l-c.github.io/horizon-reports/guide/">interrupt-l-l-c.github.io/horizon-reports/guide/</a>.</li>
+</ul>
+<div class="note"><strong>Reload once after an update.</strong> If a command answers “This command is outdated, please try again in a few minutes”, reload Discord once (Ctrl+R, or Cmd+R on a Mac) and try again. Discord keeps its own list of commands until it is reloaded.</div>
+<p><strong>What the data is, and is not.</strong> Company figures come from the SEC's own services: the numbers companies file in their annual and quarterly reports, their Form 4 insider filings, and Form 13F institutional holdings. Reports cover US-listed companies that file financial statements with the SEC; funds, ETFs and crypto are not covered. Foreign filers (Form 20-F/40-F) show their own reporting currency and no valuation. The SEC's figures service can lag a newly filed annual report; when it does, the card says so. A check marked ➖ means the figure is not on file, not that the company failed. The checks say nothing about the price or the future. Public pages carry SEC data only.</p>
+<p class="fine">About the pictures: they are the bot's own card builders rendered as Discord messages at phone width, not screenshots of the Discord app; the settings card is a labelled example member; the live report card also shows valuation and price levels from the day's share price, which cannot be photographed from filings alone. tools/guideshots regenerates them from live SEC data (one shared client, declared User-Agent, under 10 requests a second); a checker (tools/whatsnewcheck) fails if a command, option, picture or number on this page drifts from the bot or from the saved second-route outputs.</p>
+</section>
+
+</main>
+
+<footer>
+<p class="fine">Source: the company's own SEC filings. Reported facts and plain arithmetic, the same for every reader. Not advice and not a recommendation to buy or sell.</p>
+<p class="fine">Horizon is a product of Interrupt L.L.C. Page built 2026-12-24 from release 3.3.20. Pictures: real bot output, dated in each caption.</p>
+</footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('button.copy');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function(){
+      var b = this, t = b.getAttribute('data-cmd');
+      function ok(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1500); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        var done = false;
+        try { done = document.execCommand('copy'); } catch (e) { done = false; }
+        document.body.removeChild(ta);
+        if (done) { ok(); } else { window.prompt('Copy this command:', t); }
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(ok, fallback);
+      } else { fallback(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
