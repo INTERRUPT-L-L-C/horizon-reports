@@ -184,7 +184,7 @@ li{margin:.25em 0}
 <h3>What each part means</h3>
 <ul>
 <li><strong>Rules:</strong> the exact rule run, in plain words, on every card.</li>
-<li><strong>Period:</strong> screens use calendar years and the balance sheet nearest 31 December. A company whose year ends in another month is placed in the nearest calendar year, so a screen can disagree with /hz report, which uses the company's own fiscal years.</li>
+<li><strong>Period:</strong> screens read each company's own last 5 fiscal years and the balance sheet at its last fiscal year end, the same years as its /hz report. Only US-dollar figures filed under US accounting rules are read, so most foreign companies are not covered. A company whose newest annual figures are more than 16 months old is not listed.</li>
 <li><strong>Counts:</strong> how many companies passed, of how many had all the figures needed to be checked, out of the whole SEC list (7,940 companies on the day of this picture).</li>
 <li><strong>Order:</strong> last-year revenue, largest first; companies without a revenue figure come last, A–Z.</li>
 <li><strong>Pages:</strong> 40 tickers a page; add <code>page:2</code> to read on. The card states the page and the total.</li>
@@ -334,7 +334,7 @@ li{margin:.25em 0}
 <li>Reports cover US-listed companies that file financial statements with the SEC. Funds, ETFs and crypto are not covered; the bot says so instead of showing empty figures.</li>
 <li>Foreign filers (Form 20-F/40-F) show figures in their own reporting currency and no valuation.</li>
 <li>The SEC's figures service can lag a newly filed annual report; when it does, the card says a newer report was filed and its figures are not carried yet.</li>
-<li>Screens use calendar years; reports use fiscal years. Near a year end the two can disagree for a company whose year ends in another month. Both cards state their period.</li>
+<li>A list and a report can still differ, mostly when the SEC's all-company files lack a figure. The report then names the list and says why.</li>
 <li>A check marked ➖ means the figure is not on file, not that the company failed.</li>
 <li>13F holdings are a quarterly snapshot, filed up to 45 days after the quarter ends; the holders cards name their quarter.</li>
 <li>Figures refresh as filings arrive; screens recompute daily. The same figures go to every reader.</li>
