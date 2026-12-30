@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-29T08:16:12Z",
-  "date": "2026-12-29",
+  "generated": "2026-12-30T09:49:53Z",
+  "date": "2026-12-30",
   "base": "https://interrupt-l-l-c.github.io/horizon-reports",
   "max": 250,
   "force": false,
   "fresh_hours": 20,
-  "duration_seconds": 16.846518667,
-  "requests": 164,
+  "duration_seconds": 20.237491667,
+  "requests": 181,
   "selected": 4725,
-  "built": 0,
-  "skipped": 4725,
+  "built": 1,
+  "skipped": 4724,
   "failed": 0,
-  "pages_total": 4959,
+  "pages_total": 4960,
   "lists": [
     {
       "key": "profit",
       "passed": 678,
-      "evaluated": 2288,
+      "evaluated": 2289,
       "pages": 2
     },
     {
       "key": "cash",
       "passed": 794,
-      "evaluated": 2635,
+      "evaluated": 2634,
       "pages": 2
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "key": "cover",
-      "passed": 3228,
+      "passed": 3229,
       "evaluated": 4353,
       "pages": 7
     },
@@ -45,20 +45,20 @@
     },
     {
       "key": "revenue",
-      "passed": 2341,
-      "evaluated": 3692,
+      "passed": 2340,
+      "evaluated": 3691,
       "pages": 5
     },
     {
       "key": "fcf",
-      "passed": 1253,
+      "passed": 1252,
       "evaluated": 2998,
       "pages": 3
     },
     {
       "key": "debt",
-      "passed": 1596,
-      "evaluated": 2621,
+      "passed": 1598,
+      "evaluated": 2622,
       "pages": 4
     },
     {
