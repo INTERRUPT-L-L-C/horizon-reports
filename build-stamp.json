@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-30T09:49:53Z",
-  "date": "2026-12-30",
+  "generated": "2026-12-31T08:29:39Z",
+  "date": "2026-12-31",
   "base": "https://interrupt-l-l-c.github.io/horizon-reports",
   "max": 250,
   "force": false,
   "fresh_hours": 20,
-  "duration_seconds": 20.237491667,
-  "requests": 181,
-  "selected": 4725,
-  "built": 1,
-  "skipped": 4724,
+  "duration_seconds": 5534.971457666,
+  "requests": 34750,
+  "selected": 4726,
+  "built": 4726,
+  "skipped": 0,
   "failed": 0,
-  "pages_total": 4960,
+  "pages_total": 4966,
   "lists": [
     {
       "key": "profit",
@@ -33,8 +33,8 @@
     },
     {
       "key": "cover",
-      "passed": 3229,
-      "evaluated": 4353,
+      "passed": 3230,
+      "evaluated": 4354,
       "pages": 7
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "key": "revenue",
-      "passed": 2340,
+      "passed": 2341,
       "evaluated": 3691,
       "pages": 5
     },
