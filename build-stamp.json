@@ -1,82 +1,82 @@
 {
-  "generated": "2026-12-31T08:29:39Z",
-  "date": "2026-12-31",
+  "generated": "2027-01-01T10:07:16Z",
+  "date": "2027-01-01",
   "base": "https://interrupt-l-l-c.github.io/horizon-reports",
   "max": 250,
   "force": false,
   "fresh_hours": 20,
-  "duration_seconds": 5534.971457666,
-  "requests": 34750,
-  "selected": 4726,
-  "built": 4726,
-  "skipped": 0,
+  "duration_seconds": 17.882847833,
+  "requests": 178,
+  "selected": 4712,
+  "built": 1,
+  "skipped": 4711,
   "failed": 0,
-  "pages_total": 4966,
+  "pages_total": 4967,
   "lists": [
     {
       "key": "profit",
       "passed": 678,
-      "evaluated": 2289,
+      "evaluated": 2284,
       "pages": 2
     },
     {
       "key": "cash",
-      "passed": 794,
-      "evaluated": 2634,
+      "passed": 793,
+      "evaluated": 2630,
       "pages": 2
     },
     {
       "key": "dividend",
-      "passed": 652,
-      "evaluated": 1219,
+      "passed": 651,
+      "evaluated": 1216,
       "pages": 2
     },
     {
       "key": "cover",
-      "passed": 3230,
-      "evaluated": 4354,
+      "passed": 3223,
+      "evaluated": 4345,
       "pages": 7
     },
     {
       "key": "profitable",
-      "passed": 1527,
-      "evaluated": 4321,
+      "passed": 1524,
+      "evaluated": 4310,
       "pages": 4
     },
     {
       "key": "revenue",
-      "passed": 2341,
-      "evaluated": 3691,
+      "passed": 2336,
+      "evaluated": 3680,
       "pages": 5
     },
     {
       "key": "fcf",
-      "passed": 1252,
-      "evaluated": 2998,
+      "passed": 1251,
+      "evaluated": 2994,
       "pages": 3
     },
     {
       "key": "debt",
-      "passed": 1598,
-      "evaluated": 2622,
+      "passed": 1594,
+      "evaluated": 2615,
       "pages": 4
     },
     {
       "key": "shares",
-      "passed": 1758,
-      "evaluated": 4482,
+      "passed": 1755,
+      "evaluated": 4473,
       "pages": 4
     },
     {
       "key": "div",
-      "passed": 1063,
-      "evaluated": 1255,
+      "passed": 1061,
+      "evaluated": 1252,
       "pages": 3
     },
     {
       "key": "all",
-      "passed": 313,
-      "evaluated": 2944,
+      "passed": 312,
+      "evaluated": 2939,
       "pages": 1
     }
   ],
